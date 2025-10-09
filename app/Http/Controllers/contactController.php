@@ -29,6 +29,12 @@ class contactController extends Controller
         // Redirection avec message de succès
         return redirect()->route('contact')->with('success', 'Votre message a été envoyé avec succès !');
     }
+
+    public function liste()
+    {
+        $contacts = contact::all(); // Récupère tous les messages de contact depuis la base de données
+        return view('listContact', compact('contacts')); // Passe les messages à la vue
+    }
 }
 
 

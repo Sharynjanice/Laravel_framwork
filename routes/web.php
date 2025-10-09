@@ -19,3 +19,4 @@ Route::get('/', function () {
 });
 Route::get('/contact', [contactController::class, 'index'])->name('contact');
 Route::post('/contact', [ContactController::class, 'send'])->name('contact.send');
+route::get('/listContact', [ContactController::class, 'liste'])->name('contact.list');
